@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="800.0" prefWidth="800.0" styleClass="anchor-pane" stylesheets="@style.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.brendanrendijsca2.RouteFinderController">
+   <ImageView fx:id="ImageView" fitHeight="400.0" fitWidth="700.0" layoutX="50.0" layoutY="27.0" onMouseClicked="#SelectStartPoint" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../../images/London_Underground_Zone_1_Highlighted.svg.png" />
+      </image></ImageView>
+
+ <Label fx:id="welcomeText" />
+ <Button layoutX="502.0" layoutY="570.0" onAction="#ShowSingleRoute" style="-fx-background-color: #FFA500;" text="Show Single Route" textFill="#141414">
+      <font>
+         <Font size="13.0" />
+      </font></Button>
+   <Label fx:id="number" layoutX="172.0" layoutY="511.0" prefHeight="26.0" prefWidth="53.0" style="-fx-text-fill: #FFFFFF;" />
+   <ComboBox fx:id="startPoint" layoutX="490.0" layoutY="482.0" onAction="#SelectStartPoint" prefWidth="150.0" promptText="Start Point" style="-fx-background-color: #FFA500;" />
+   <ComboBox fx:id="EndPoint" layoutX="490.0" layoutY="516.0" onAction="#SelectEndPoint" prefWidth="150.0" promptText="End Point" style="-fx-background-color: #FFA500;" />
+   <Button layoutX="501.0" layoutY="607.0" onAction="#ShowFastestRoute" style="-fx-background-color: #FFA500;" text="Show Fastest Route">
+      <font>
+         <Font size="13.0" />
+      </font>
+   </Button>
+   <ListView fx:id="routeView" layoutX="48.0" layoutY="461.0" prefHeight="200.0" prefWidth="422.0" />
+   <Button layoutX="530.0" layoutY="452.0" mnemonicParsing="false" onAction="#LoadData" style="-fx-background-color: #FFA500;" text="Load Data" />
+   <Button layoutX="683.0" layoutY="452.0" mnemonicParsing="false" onAction="#ResetMap" style="-fx-background-color: #FFA500;" text="Reset Map" />
+   <ComboBox fx:id="waypointStation" layoutX="655.0" layoutY="482.0" prefHeight="25.0" prefWidth="130.0" promptText="Waypoint" style="-fx-background-color: #FFA500;" />
+   <Button layoutX="671.0" layoutY="608.0" mnemonicParsing="false" onAction="#ClearWaypoint" style="-fx-background-color: #FFA500;" text="Clear Waypoint" />
+</AnchorPane>
